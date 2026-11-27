@@ -65,6 +65,8 @@ combo box: insert('combo_box = egui.ComboBox("", "").selected_text(selected_text
 collapsing|collapse: user.insert_snippet("async with ui.collapsing($1) as ${{2:collapsing_ui}}:\n\t$0")
 ui method: user.fire_chicken_insert_around_cursor("async def ", "(self, ui: egui.ui) -> None:")
 wrapper: 'ui_wrapper'
+concatenate formats:
+    user.insert_snippet("ui_wrapper.concatenate_formatted_text(\n\t($0)\n)")
 title: user.fire_chicken_insert_around_cursor("ui_wrapper.title(", ")")
 
 windows context: 'windows_context = Context()\nwindows_context.matches = "os: windows"'

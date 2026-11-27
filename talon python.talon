@@ -67,7 +67,7 @@ ui method: user.fire_chicken_insert_around_cursor("async def ", "(self, ui: egui
 wrapper: 'ui_wrapper'
 concatenate formats:
     user.insert_snippet("ui_wrapper.concatenate_formatted_text(\n\t($0)\n)")
-title: user.fire_chicken_insert_around_cursor("ui_wrapper.title(", ")")
+wrapper title: user.fire_chicken_insert_around_cursor("ui_wrapper.title(", ")")
 
 windows context: 'windows_context = Context()\nwindows_context.matches = "os: windows"'
 mac context: 'mac_context = Context()\nmac_context.matches = "os: mac"'
